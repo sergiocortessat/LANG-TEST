@@ -10,3 +10,9 @@ def test_lookup_known_supplier() -> None:
 def test_lookup_unknown_supplier() -> None:
     result = lookup_supplier.invoke({"name": "Missing GmbH"})
     assert "No registry entry" in result
+
+
+def test_lookup_globex_supplier() -> None:
+    result = lookup_supplier.invoke({"name": "Globex Corporation"})
+    assert "status=trusted" in result
+    assert "Net 45" in result
