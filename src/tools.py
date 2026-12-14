@@ -16,6 +16,11 @@ SUPPLIERS: dict[str, dict[str, str]] = {
         "payment_terms": "Net 30",
         "notes": "Perishable goods. Contact: ap@flowerexport.example",
     },
+    "Globex Corporation": {
+        "status": "trusted",
+        "payment_terms": "Net 45",
+        "notes": "Bulk orders. Contact: billing@globex.example",
+    },
     "Acme Supplies": {
         "status": "new",
         "payment_terms": "Net 14",
